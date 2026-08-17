@@ -47,8 +47,6 @@ Create EDA visualizations.
 Analyze patterns, relationships, and outliers.
 Run all notebook cells to reproduce the analysis results. 
 
-## Google Colab Notebook
-https://colab.research.google.com/drive/1wOW1VEpybixTtFE9LNYgftxiHZZxhQ2Y?usp=sharing
 
 
 ## Screenshots
@@ -68,6 +66,12 @@ https://colab.research.google.com/drive/1wOW1VEpybixTtFE9LNYgftxiHZZxhQ2Y?usp=sh
 
 ### Box Plot
 <img width="1920" height="1080" alt="Screenshot 2026-07-29 18 15 32" src="https://github.com/user-attachments/assets/e133b6f2-bd4a-4940-8e3e-a90c47837560" />
+
+
+## Google Colab Notebook
+https://colab.research.google.com/drive/1wOW1VEpybixTtFE9LNYgftxiHZZxhQ2Y?usp=sharing
+
+
 
 ## GitHub Repository
 https://github.com/Annamdevula1/CodeOrbit_ExploratoryDataAnalysis.git
