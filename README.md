@@ -35,16 +35,26 @@ The dataset contains three species:
 
 ## Setup Instructions
 
-Install the required Python libraries.
 Open Google Colab or Jupyter Notebook.
+
+Install the required Python libraries.
+
 Upload the Iris dataset (iris.csv).
+
 Import the required libraries (Pandas, NumPy, Matplotlib, and Seaborn).
+
 Load the dataset into a DataFrame.
+
 Check the dataset structure and information.
-Perform data cleaning and check for missing values.
+
+Perform data cleaning and check for missing values and handle them if necessarily.
+
 Generate descriptive statistics.
+
 Create EDA visualizations.
+
 Analyze patterns, relationships, and outliers.
+
 Run all notebook cells to reproduce the analysis results. 
 
 
